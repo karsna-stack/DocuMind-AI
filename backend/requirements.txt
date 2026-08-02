@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+supabase
+google-generativeai
+pdfplumber
+pypdf
+python-docx
+pillow
+numpy
+passlib[bcrypt]
+python-jose[cryptography]
+python-dotenv
